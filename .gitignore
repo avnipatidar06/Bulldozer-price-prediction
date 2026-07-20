@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/
+.env
+.DS_Store
+
+data/
+model/
+
+*.csv
+
+*.zip
