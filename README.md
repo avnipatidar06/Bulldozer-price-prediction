@@ -132,6 +132,10 @@ Evaluation Metric:
 
 ---
 
+## Note
+
+The trained model file and dataset are not included in this repository because they exceed GitHub's file size limits. The repository contains the complete source code, preprocessing pipeline, and application used for the project.
+
 ## 👨‍💻 Author
 
 **Avni Patidar**
